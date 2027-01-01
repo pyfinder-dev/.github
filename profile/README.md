@@ -8,7 +8,9 @@ You can also replay selected events.
 ## Install PyFinder and ShakeMap
 
 Follow the [Mac and Linux guide](https://github.com/pyfinder-dev/pyfinder-deploy)
-to download the three repositories and prepare Python. In `pyfinder-deploy`,
+to download the three repositories and prepare Python.
+Already have the VS30 or topography grids? [Reuse your local files](https://github.com/pyfinder-dev/pyfinder-deploy/blob/master/docs/data-preparation.md#use-files-you-already-have)
+to avoid downloading up to 860 MB. In `pyfinder-deploy`,
 run **`make install`** to start ShakeMap and check the connection.
 PyFinder stays offline until you run **`make start`**, review pending work
 and confirm live processing.
